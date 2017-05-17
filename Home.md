@@ -1,4 +1,5 @@
 # Welcome to the Official ProjectPegasus wiki!
+![Alt text] ("http://pegasustheatre.org/wp-content/uploads/2014/11/pegasus_009.jpg")
 Here you will find some cool information about the project.
 If you'd like to see something added to the wiki let us know.
 
@@ -27,6 +28,12 @@ about it by submitting a report under "Issues".
 Okay awesome. Just fork off of this repo and issue a pull request and your changes
 will be looked over and if it benefits the overall project then they will be included.
 
+
+# Miscellaneous 
++ Number of views so far 300+
++ Number of Unique Cloners so far 5
++ Projects based off of this : Project Pygasus
++ https://github.com/SarkW/ProjectPygasus
 
 
 
