@@ -1,5 +1,5 @@
 # Welcome to the Official ProjectPegasus wiki!
-![Alt text]( http://artscene.textfiles.com/asciiart/.png/dragon.txt.png  "project-pegasus")
+![Alt text]( https://chriscarey.com/wp/wp-content/uploads/2008/02/Screen-Shot-2014-08-17-at-4.22.57-PM.png  "project-pegasus")
 
 Here you will find some cool information about the project.
 If you'd like to see something added to the wiki let us know.
