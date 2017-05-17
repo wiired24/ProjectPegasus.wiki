@@ -1,5 +1,5 @@
 # Welcome to the Official ProjectPegasus wiki!
-![Alt text] ("http://pegasustheatre.org/wp-content/uploads/2014/11/pegasus_009.jpg")
+![Alt text] (http://pegasustheatre.org/wp-content/uploads/2014/11/pegasus_009.jpg)
 Here you will find some cool information about the project.
 If you'd like to see something added to the wiki let us know.
 
