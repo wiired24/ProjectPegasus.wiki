@@ -13,7 +13,7 @@ with the title of your app, a short description, and a link for us
 to test it. We will test and upon testing as long as nothing breaks
 we will add your homebrew to the client to reach thousands of people.
 
-# I got an APPX package what is it and how do I install to my Xbox One?
+# I got an APPX package, what is it, and how do I install to my Xbox One?
 APPX is the standard UWP Package for Windows 10 devices. The APPX enables
 us to sideload the program on to the Xbox One. If you don't know how to 
 sideload APPX Packages for now check out this link and begin from Step 3.
@@ -34,8 +34,8 @@ will be looked over and if it benefits the overall project then they will be inc
 + Number of views so far 300+
 + Number of Unique Cloners so far 5
 + Projects based off of this : Project Pygasus
-+ A Python Port written by SarkW which you can
-+ check out here https://github.com/SarkW/ProjectPygasus
+  A Python Port written by SarkW which you can
+  check out here https://github.com/SarkW/ProjectPygasus
 
 
 
