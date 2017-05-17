@@ -34,7 +34,8 @@ will be looked over and if it benefits the overall project then they will be inc
 + Number of views so far 300+
 + Number of Unique Cloners so far 5
 + Projects based off of this : Project Pygasus
-+ https://github.com/SarkW/ProjectPygasus
++ A Python Port written by SarkW which you can
++ check out here https://github.com/SarkW/ProjectPygasus
 
 
 
