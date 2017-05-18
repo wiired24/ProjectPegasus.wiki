@@ -16,8 +16,8 @@ we will add your homebrew to the client to reach thousands of people.
 # I got an APPX package, what is it, and how do I install to my Xbox One?
 APPX is the standard UWP Package for Windows 10 devices. The APPX enables
 us to sideload the program on to the Xbox One. If you don't know how to 
-sideload APPX Packages for now check out this link and begin from Step 3.
-https://gbatemp.net/threads/how-to-sideload-chip8-emulator-on-xbox-one.470025/
+sideload APPX Packages be sure to check out the "Installing APPX Packages" PDF
+in the binaries folder.
 
 
 # I received a weird error or crash
