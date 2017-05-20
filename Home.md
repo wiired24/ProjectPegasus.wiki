@@ -31,7 +31,7 @@ will be looked over and if it benefits the overall project then they will be inc
 
 
 # Miscellaneous 
-+ Number of views so far 300+
++ Number of views so far 600+
 + Number of Unique Cloners so far 5
 + Projects based off of this : Project Pygasus
   A Python Port written by SarkW which you can
