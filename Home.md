@@ -30,12 +30,6 @@ Okay awesome. Just fork off of this repo and issue a pull request and your chang
 will be looked over and if it benefits the overall project then they will be included.
 
 
-# Miscellaneous 
-+ Number of views so far: 900+
-+ Number of Unique Cloners so far: 9
-+ Projects based off of this : Project Pygasus
-  A Python Port written by SarkW which you can
-  check out here https://github.com/SarkW/ProjectPygasus
 
 
 
